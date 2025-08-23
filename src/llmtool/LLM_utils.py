@@ -188,7 +188,7 @@ class LLM:
         """
         Infer using the DeepSeek model
         """
-        api_key = os.environ.get("DEEPSEEK_API_KEY2")
+        api_key = os.environ.get("DASHSCOPE_API_KEY")
         model_input = [
             {
                 "role": "system",
@@ -198,7 +198,7 @@ class LLM:
         ]
 
         def call_api():
-            client = OpenAI(api_key=api_key, base_url="https://api.deepseek.com")
+            client = OpenAI(api_key=api_key, base_url="https://dashscope.aliyuncs.com/compatible-mode/v1")
             response = client.chat.completions.create(
                 model=self.online_model_name,
                 messages=model_input,
