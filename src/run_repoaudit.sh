@@ -1,9 +1,9 @@
 #!/bin/bash
 SCAN_TYPE=$1
 LANGUAGE=Cpp
-MODEL=deepseek-v3
+MODEL=qwen3-235b-a22b-thinking-2507
 BUG_TYPE=NPD
-PROJECT=sofa-pbrpc
+PROJECT=toy
 
 # For demo/test run
 python3 repoaudit.py \
